@@ -1,6 +1,6 @@
 # FrontDesko — Free Hotel PMS (Free Forever, Unlimited Rooms)
 
-**The full hotel property management system, free at any size.** A 6-room guesthouse
+**The full hotel property management system — with direct booking engine, guest app and POS — free at any size.** A 6-room guesthouse
 and a 50-room hotel pay the same for the core system: nothing. No trial clock, no
 room cap, no credit card.
 
@@ -16,9 +16,9 @@ your browser the same day.
 
 | | Free forever | Paid (optional) |
 |---|---|---|
-| **What** | Full PMS: front desk, reservations, housekeeping, guest profiles, reporting | Channel manager + booking engine bundle |
+| **What** | PMS (front desk, reservations, housekeeping, guest profiles, reporting) + **direct booking engine** + **guest app** + **POS** | Channel manager + AI assistant |
 | **Limit** | **None — unlimited rooms, unlimited time** | Per-property subscription |
-| **Who pays it** | Nobody | Properties that want OTA sync + commission-free direct bookings |
+| **Who pays it** | Nobody | Properties that want OTA sync and the AI assistant |
 
 Most "free" hotel software is a trial, a room-capped tier, or a self-hosted project
 you maintain yourself. We compare them honestly (including our competitors) here:
@@ -27,26 +27,29 @@ you maintain yourself. We compare them honestly (including our competitors) here
 | | FrontDesko | NoBeds | QloApps | KWHotel Free |
 |---|---|---|---|---|
 | Room limit on free | **None** | 10 rooms | None | Not published |
+| Booking engine on free | **Included** | 1 included | Included | Not in free |
 | How it runs | Cloud, hosted | Cloud, hosted | Self-hosted | Windows desktop |
 | Maintenance on you | No | No | Yes (server, SSL, backups) | Yes (one PC) |
 
-## What's in the free PMS
+## What's free — the PMS and more
 
 - **Front desk & reservations** — calendar, drag-and-drop room assignment, group bookings, walk-ins, check-in/out
 - **Housekeeping** — real-time room status connected to the desk
 - **Guest profiles & folios** — history, preferences, split payments, tax-compliant invoices
 - **Reporting** — occupancy, ADR, RevPAR without spreadsheet nights
+- **[Direct booking engine](https://frontdesko.app/booking-engine)** — commission-free reservations on your own website, your brand end to end
+- **Guest app** — your guests' stay in their pocket
+- **[POS](https://frontdesko.app/hotel-pos-system)** — restaurant, bar and spa charges posting straight to the folio
 - **Multi-property** — 2–50 properties on one dashboard ([details](https://frontdesko.app/multi-property-hotel-management))
-- **Ask FrontDesko AI assistant** — answers staff questions from your live data; read-only by default, replies in your staff's language ([how it works](https://frontdesko.app/ai-assistant))
 - **Local compliance shipped** — GST (India), ZATCA (Saudi), VAT/MTD (UK/EU), local currencies and OTA mixes across 25+ markets
 
-## What the paid bundle adds
+## What the paid plan adds
 
 - **[Channel manager](https://frontdesko.app/channel-manager)** — two-way real-time sync with 200+ OTAs (Booking.com, Expedia, Agoda, Airbnb, MakeMyTrip, Goibibo…)
-- **[Booking engine](https://frontdesko.app/booking-engine)** — commission-free direct bookings on your own website, carrying your brand end to end
+- **[Ask FrontDesko AI assistant](https://frontdesko.app/ai-assistant)** — answers staff questions from your live property data; read-only by default, replies in your staff's language
 
 Why split it this way? OTA commissions run 15–25% per reservation; direct costs ~2–3%.
-The bundle pays for itself the moment it shifts a handful of bookings direct —
+With the booking engine already free, the paid plan pays for itself the moment the channel manager shifts a handful of bookings direct —
 **[the math, worked for a 30-room hotel](https://frontdesko.app/hotel-direct-booking-vs-ota-costs)**.
 
 ## Quick start (no code)
@@ -64,8 +67,8 @@ The bundle pays for itself the moment it shifts a handful of bookings direct —
 ## FAQ
 
 **Is it actually free forever?**
-Yes. The full PMS, any number of rooms, no time limit. The channel manager + booking
-engine bundle is the only paid part, and it's optional.
+Yes. The full PMS, booking engine, guest app and POS — any number of rooms, no time
+limit. The channel manager + AI assistant plan is the only paid part, and it's optional.
 
 **Is this open source?**
 No — FrontDesko is a hosted service, and this repo is its showcase. You use it by
