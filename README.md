@@ -58,6 +58,18 @@ With the booking engine already free, the paid plan pays for itself the moment t
 2. Add your property, rooms and rates (most properties are live within 24 hours; we migrate your data free)
 3. Run your front desk — and **[book a demo](https://frontdesko.app/demo)** if you want a guided walkthrough first
 
+## Try it from your AI assistant (MCP)
+
+FrontDesko runs a public [MCP server](https://github.com/anmols/frontdesko-mcp) — add
+`https://mcp.frontdesko.app/mcp` to Claude, ChatGPT or Cursor and ask it real
+questions: pricing, comparisons vs Cloudbeds/Mews/eZee, OTA-commission math, or
+live availability on a demo property. No signup, read-only, every answer cites
+its source.
+
+```bash
+claude mcp add --transport http frontdesko https://mcp.frontdesko.app/mcp
+```
+
 ## For developers & agencies
 
 - **[REST API](https://frontdesko.app/api-docs)** — build your own reporting or portal on top
