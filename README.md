@@ -1,4 +1,4 @@
-# FrontDesko — Free Hotel PMS (Free Forever, Unlimited Rooms)
+# FrontDesko — The Simple, Free, Modern PMS for Independent Hotels
 
 **The full hotel property management system — with direct booking engine, guest app and POS — free at any size.** A 6-room guesthouse
 and a 50-room hotel pay the same for the core system: nothing. No trial clock, no
